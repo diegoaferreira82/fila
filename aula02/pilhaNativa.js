@@ -1,0 +1,10 @@
+const listaReproduzidas = [];
+listaReproduzidas.push("Musica A");
+listaReproduzidas.push("Musica B");
+listaReproduzidas.push("Musica C");
+console.log("Lista atual: ", listaReproduzidas);
+console.log("Ultima reproduzida: ", listaReproduzidas.pop());
+console.log("Lista atual: ", listaReproduzidas);
+listaReproduzidas.push("Musica Z");
+console.log("Ultima reproduzida: ", listaReproduzidas.pop());
+console.log("Lista atual: ", listaReproduzidas);

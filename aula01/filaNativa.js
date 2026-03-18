@@ -1,0 +1,11 @@
+const listaDeMusicas = [];
+listaDeMusicas.push("musica 01");
+listaDeMusicas.push("musica 02");
+console.log("Lista de musicas", listaDeMusicas);
+const musicaAExecutar = listaDeMusicas.shift();
+console.log("Musica a executar: ", musicaAExecutar);
+console.log("Lista de musicas: ", listaDeMusicas);
+listaDeMusicas.push("Musica 99");
+const novaMusicaAExecutar = listaDeMusicas.shift();
+console.log("Musica a executar: ", novaMusicaAExecutar);
+console.log("Lista de Musicas: ", listaDeMusicas);
